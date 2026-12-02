@@ -4,10 +4,10 @@ pull_request_rules:
       - check-success = "check-nix"
       - check-success = "pre-commit.ci - pr"
       - or:
+          - approved-reviews-by = arntanguy
           - author = dependabot[bot]
-          - author = gepetto-flake-updater[bot]
+          - author = mc-rtc-nixpkgs-flake-updater[bot]
           - author = github-actions[bot]
-          - author = arntanguy
           - author = pre-commit-ci[bot]
     actions:
       merge:
